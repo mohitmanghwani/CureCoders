@@ -1,0 +1,7 @@
+{
+  "name": "MediSense AI",
+  "description": "An AI-powered healthcare symptom checker with risk analysis, interactive follow-ups, and hospital recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

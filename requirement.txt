@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+itsdangerous
+googlemaps
+langchain
+langchain-ollama
+langchain-community
